@@ -13,12 +13,12 @@
 
 window.CONFIG_PROYECTO = {
   firebase: {
-    apiKey: 'REEMPLAZA_API_KEY',
-    authDomain: 'REEMPLAZA_PROYECTO.firebaseapp.com',
-    projectId: 'REEMPLAZA_PROYECTO',
-    storageBucket: 'REEMPLAZA_PROYECTO.firebasestorage.app',
-    messagingSenderId: 'REEMPLAZA_SENDER_ID',
-    appId: 'REEMPLAZA_APP_ID'
+    apiKey: 'AIzaSyBhRU6VLeovnG0UAYXRPzLhBwwGM7ZEu9g',
+    authDomain: 'saiteck-fix.firebaseapp.com',
+    projectId: 'saiteck-fix',
+    storageBucket: 'saiteck-fix.firebasestorage.app',
+    messagingSenderId: '945093112892',
+    appId: '1:945093112892:web:bab9b62deab91ea8e2bf39'
   },
   // Región donde se publican las Cloud Functions (functions/index.js)
   region: 'us-central1'
