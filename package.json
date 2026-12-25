@@ -1,0 +1,23 @@
+{
+  "name": "saiteck-fix",
+  "version": "1.0.0-a.1.0",
+  "private": true,
+  "description": "SaiTeck Fix: punto de venta y órdenes de servicio para talleres de reparación de celulares",
+  "scripts": {
+    "postinstall": "npm --prefix functions install",
+    "start": "node demo/iniciar.mjs",
+    "test": "firebase emulators:exec --only firestore --project demo-saiteckfix \"node --test --test-concurrency=1 pruebas/*.test.mjs\"",
+    "test:functions": "npm --prefix functions test",
+    "configurar": "node herramientas/configurar-firebase.mjs",
+    "deploy": "firebase deploy"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^5.0.0",
+    "express": "^4.21.2",
+    "firebase": "^12.0.0",
+    "firebase-tools": "^13.35.0"
+  }
+}

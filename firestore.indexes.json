@@ -1,0 +1,10 @@
+{
+  "indexes": [],
+  "fieldOverrides": [
+    { "collectionGroup": "fotosOrden", "fieldPath": "datos", "indexes": [] },
+    { "collectionGroup": "ordenes", "fieldPath": "historial", "indexes": [] },
+    { "collectionGroup": "ordenes", "fieldPath": "cotizaciones", "indexes": [] },
+    { "collectionGroup": "ordenes", "fieldPath": "refacciones", "indexes": [] },
+    { "collectionGroup": "ordenes", "fieldPath": "pagos", "indexes": [] }
+  ]
+}
